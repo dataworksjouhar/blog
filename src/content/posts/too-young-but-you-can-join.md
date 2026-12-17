@@ -14,7 +14,7 @@ I had played competitive basketball, represented my university, broken my nose a
 I had gone to enrol my son.
 
 <figure style="margin:26px 0;">
-<video controls playsinline preload="metadata" poster="/images/thumbs/too-young-but-you-can-join.jpg" style="width:100%;height:auto;border-radius:12px;display:block;" aria-label="A short film of Brazilian Jiu-Jitsu training with lines from this article">
+<video controls playsinline preload="metadata" poster="/images/breathe-go-slow-cover.jpg" style="width:100%;height:auto;border-radius:12px;display:block;" aria-label="A short film of Brazilian Jiu-Jitsu training with lines from this article">
 <source src="/images/breathe-go-slow.mp4" type="video/mp4">
 </video>
 <figcaption>Breathe. Go slow. A 52-second film, best with sound on.</figcaption>
