@@ -72,7 +72,7 @@ He tapped. We went again, and I managed another submission.
 
 I cannot fully explain the happiness I felt that day. I kept remembering the person I had been on my third day, sitting at home, convinced that I was never going back. I was glad I hadn't listened to that version of myself.
 
-## "Breathe. Go slow."
+## “Breathe. Go slow.”
 
 To me, Jiu-Jitsu felt like human chess. Every move creates a possible response, and even with a plan, you can find yourself in a completely different position and have to work out what to do next.
 
