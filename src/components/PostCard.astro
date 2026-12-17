@@ -8,6 +8,7 @@ interface Props {
       title: string;
       description: string;
       date: Date;
+      category?: 'notes' | 'projects' | 'reflections';
       level?: 'beginner' | 'intermediate' | 'advanced';
       tags: string[];
       featured: boolean;
@@ -24,7 +25,7 @@ interface Props {
 }
 const { post } = Astro.props;
 const {
-  title, description, date, level, featured, external,
+  title, description, date, category, level, featured, external,
   impact, tools, demo, repo, video, thumbnail, priority,
 } = post.data;
 const isFeatured = typeof priority === 'number';
@@ -49,6 +50,7 @@ const extraLinks = [
   <div class="badges">
     {isFeatured && <span class="badge featured">Featured</span>}
     {level && <span class={`badge level-${level}`}>{level}</span>}
+    {category === 'reflections' && <span class="badge reflection">Reflection</span>}
   </div>
 
   <a class="card-link" href={href}>

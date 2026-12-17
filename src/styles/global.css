@@ -127,6 +127,7 @@ h1,h2,h3,h4{font-family:var(--display);line-height:1.06;letter-spacing:-.015em;f
 .badge.level-beginner{background:rgba(63,125,84,.1);color:var(--green);border-color:rgba(63,125,84,.28)}
 .badge.level-intermediate{background:rgba(185,138,46,.13);color:#8a6a1f;border-color:rgba(185,138,46,.32)}
 .badge.level-advanced{background:rgba(200,98,59,.1);color:var(--terra);border-color:rgba(200,98,59,.3)}
+.badge.reflection{background:var(--azure-light);color:var(--azure-deep);border-color:rgba(14,77,128,.22)}
 .badge.featured{background:var(--ink);color:var(--gold);border-color:var(--ink)}
 
 .empty{border:1px dashed var(--line);border-radius:18px;padding:48px 28px;text-align:center;

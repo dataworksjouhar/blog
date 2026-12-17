@@ -4,6 +4,7 @@ description: "I went to enrol my son in martial arts and joined Brazilian Jiu-Ji
 date: 2026-12-17
 category: "reflections"
 tags: ["personal-notes", "jiu-jitsu"]
+tools: ["Jiu-Jitsu", "Being a beginner", "Short film"]
 featured: false
 ---
 
@@ -17,7 +18,7 @@ I had gone to enrol my son.
 <video controls playsinline preload="metadata" poster="/images/breathe-go-slow-cover.jpg" style="width:100%;height:auto;border-radius:12px;display:block;" aria-label="A short film of Brazilian Jiu-Jitsu training with lines from this article">
 <source src="/images/breathe-go-slow.mp4" type="video/mp4">
 </video>
-<figcaption>Breathe. Go slow. A 52-second film, best with sound on.</figcaption>
+<figcaption style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#726657;margin-top:10px;text-align:center">Breathe. Go slow. A 52-second film, best with sound on.</figcaption>
 </figure>
 
 ## An unexpected beginning
@@ -92,7 +93,7 @@ Jiu-Jitsu didn't solve my problems at work, but it helped me face them with a be
 
 I was the only Indian in my training group. Most of the brothers were Kuwaitis, and there were others from different countries, including Spain. Never once did I feel like an outsider.
 
-![Two training partners in white gis smiling after a Jiu-Jitsu session](/images/bjj-brotherhood.jpg)
+<img src="/images/bjj-brotherhood.jpg" alt="Two training partners in white gis smiling after a Jiu-Jitsu session" width="1080" height="1080" loading="lazy" style="display:block;width:min(100%,440px);height:auto;margin:26px auto;">
 
 The very people who would submit me during sparring were often the ones who took the time to teach me how to avoid it the next time. I learned something from every coach at the academy, and I am particularly grateful to Coach Suleiman, Coach Abu Riyad and Coach Abdul Azeez for their patience, and for everything they taught me about composure, discipline and humility.
 
