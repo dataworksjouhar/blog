@@ -97,4 +97,4 @@ scales to new data without needing you in the loop.
 If you are facing a similar data quality problem and want to build something like
 this, feel free to reach out. I am always happy to talk through the approach and
 guide you on how it can be done. You will find me on
-[LinkedIn](https://www.linkedin.com/in/mohammed-jouhar-a631b587/).
+[LinkedIn](https://www.linkedin.com/in/mohammedjouhar).
